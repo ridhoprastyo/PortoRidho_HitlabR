@@ -1,0 +1,91 @@
+body {
+    font-family: 'Montserrat', sans-serif,;
+    scroll-behavior: smooth;
+}
+
+section {
+    padding-top: 80px;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+header h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 18px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card h5 {
+  font-weight: 600;
+}
+
+.card p {
+  font-weight: 500;
+}
+
+#skills .row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+form {
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  background-color: #ffffff;
+}
+
+
+footer {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+
+  header {
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  #skills .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
