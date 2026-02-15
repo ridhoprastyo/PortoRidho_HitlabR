@@ -1,23 +1,33 @@
+/* ======================
+   GLOBAL
+====================== */
 body {
-    font-family: 'Montserrat', sans-serif,;
-    scroll-behavior: smooth;
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 section {
-    padding-top: 80px;
+  padding-top: 100px;
 }
 
 .navbar {
-    padding: 15px 0;
+  padding: 15px 0;
+  transition: background 0.3s ease;
 }
 
 .navbar-brand {
-    font-weight: 700;
-    letter-spacing: 1px;
+  font-weight: 700;
+  letter-spacing: 1px;
 }
 
+
+/* ======================
+   HERO
+====================== */
 header {
   background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  transition: background 0.3s ease;
 }
 
 header h1 {
@@ -29,6 +39,17 @@ header p {
   font-size: 18px;
   margin-top: 15px;
   margin-bottom: 20px;
+}
+
+
+/* ======================
+   SKILLS CARD
+====================== */
+#skills .row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .card {
@@ -50,26 +71,90 @@ header p {
   font-weight: 500;
 }
 
-#skills .row {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
 
+/* ======================
+   FORM
+====================== */
 form {
   padding: 25px;
   border-radius: 15px;
   box-shadow: 0 5px 20px rgba(0,0,0,0.08);
   background-color: #ffffff;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 
+/* ======================
+   FOOTER
+====================== */
 footer {
   font-size: 14px;
   letter-spacing: 1px;
+  transition: background 0.3s ease;
 }
 
+
+/* ======================
+   DARK MODE
+====================== */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+  background-color: #1e1e1e !important;
+}
+
+/* Hero */
+body.dark-mode header {
+  background: #1e1e1e;
+}
+
+/* Section background fix */
+body.dark-mode .bg-light {
+  background-color: #1a1a1a !important;
+}
+
+/* Card */
+body.dark-mode .card {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Form */
+body.dark-mode form {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+}
+
+/* Footer */
+body.dark-mode footer {
+  background-color: #1e1e1e !important;
+}
+
+/* Force text color override Bootstrap */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h5,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode a {
+  color: #e0e0e0 !important;
+}
+
+/* Override Bootstrap text utilities */
+body.dark-mode .text-success,
+body.dark-mode .text-warning {
+  color: #e0e0e0 !important;
+}
+
+
+/* ======================
+   RESPONSIVE
+====================== */
 @media (max-width: 768px) {
 
   header {
@@ -88,4 +173,5 @@ footer {
   .card {
     width: 100%;
   }
+
 }
